@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:40px;font-weight:600;letter-spacing:-.5px}
+.r{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{fill-opacity:0}}
+.small{font-size:15px;font-weight:400;fill:#7d8590;letter-spacing:0}
+</style>
+<text x="0" y="50" class="r" style="animation-delay:0.15s"><tspan fill="#e6edf3">I'm </tspan><tspan fill="#ff7b72">Naoto</tspan><tspan fill="#e6edf3">. A Brazilian-Japanese</tspan></text>
+<text x="0" y="108" class="r" style="animation-delay:0.33s"><tspan fill="#e6edf3">computer science student at </tspan><tspan fill="#79c0ff">Mackenzie</tspan><tspan fill="#e6edf3">,</tspan></text>
+<text x="0" y="166" class="r" style="animation-delay:0.51s"><tspan fill="#e6edf3">breaking things in </tspan><tspan fill="#ff7b72">cybersecurity</tspan><tspan fill="#e6edf3"> and</tspan></text>
+<text x="0" y="224" class="r" style="animation-delay:0.69s"><tspan fill="#e6edf3">teaching machines to </tspan><tspan fill="#79c0ff">learn</tspan><tspan fill="#e6edf3"> (sometimes).</tspan><tspan class="cur" fill="#ff7b72">▍</tspan></text>
+<line x1="0" y1="256" x2="880" y2="256" stroke="#30363d"/>
+<text x="0" y="282" class="small">Brazil 🇧🇷🇯🇵 · CS @ UPM · pre-sales trainee · probably debugging right now</text>
+</svg>
