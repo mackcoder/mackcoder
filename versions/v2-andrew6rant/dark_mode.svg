@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',monospace" width="985px" height="530px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; size-adjust: 109%; }
+.key {fill: #ffa657;} .value {fill: #a5d6ff;} .cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+.ln {opacity: 0; animation: in .35s ease-out forwards;}
+@keyframes in { from {opacity: 0; transform: translateX(-6px);} to {opacity: 1; transform: none;} }
+.art {animation: glow 6s ease-in-out infinite;}
+@keyframes glow { 50% {opacity: .75;} }
+@media (prefers-reduced-motion: reduce) { .ln, .art {animation: none; opacity: 1;} }
+</style>
+<rect width="985px" height="530px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="art">
+<tspan x="15" y="30">|ii||i|!,.                 ';:||iiii</tspan>
+<tspan x="15" y="50">|||i|:'                     '`!i|iii</tspan>
+<tspan x="15" y="70">|ii:.                        .:|iiii</tspan>
+<tspan x="15" y="90">i|'        .`,;;!!;:,'        .;iiii</tspan>
+<tspan x="15" y="110">i'       :ik%HHMMHH%%mj:.      '|iii</tspan>
+<tspan x="15" y="130">|.     ,im%%HHHMHH%%mmmmk;.    .|iii</tspan>
+<tspan x="15" y="150">|'    :kmm%HHHMMHHHH%%mmmm!.   `iiji</tspan>
+<tspan x="15" y="170">!    'jmmmmmm%HHHHH%%mkjjji;   `jjjj</tspan>
+<tspan x="15" y="190">|`   |j|!;;:,:!ijji|!,`,:::;,  'ijjj</tspan>
+<tspan x="15" y="210">|:  `kj||jkmj|!!ikj!;|jkji!;;  :jjjj</tspan>
+<tspan x="15" y="230">!|, `kki;:,.`:!k%MHji;,.',`!|.:iiijj</tspan>
+<tspan x="15" y="250">!!|``m%mmkjijk%%mHHkkmkiijjkj`!||iii</tspan>
+<tspan x="15" y="270">|;||,im%%%%%%H%%%H%mkm%mmmmki` ;||i|</tspan>
+<tspan x="15" y="290">i%m|`;jjkm%%HHk|:::`,|%%mmki;,,;!|||</tspan>
+<tspan x="15" y="310">;j%mm!ijkkm%%Hk:;;::`;%%kkj|:,!!!!!|</tspan>
+<tspan x="15" y="330">;;|k%j|kkkm%%mmkii|||iijkji|:;!;!!!!</tspan>
+<tspan x="15" y="350">;;::!;!jjkmmj!::;||!;:,;ij|!:;;;;!|!</tspan>
+<tspan x="15" y="370">;;;;:,,!iijjjjkj|;:::;ii!!;::;;;;!!|</tspan>
+<tspan x="15" y="390">:::;:,,,;||ijjkkji|!!|i|;;:,:::::;!!</tspan>
+<tspan x="15" y="410">:::::,,`,!!||ijjjii||!!;:``,,,:::;;!</tspan>
+<tspan x="15" y="430">:::::,`;;;;:,,::::,,,,,,`'''``,,,::;</tspan>
+<tspan x="15" y="450">:::::`;MMmi;,`''''''',::``:,''``,:::</tspan>
+<tspan x="15" y="470">:::,,|@@@@@Hmi!;,`''`,::` `:|!'''`,:</tspan>
+<tspan x="15" y="490">,:;|m@@@@@@@@MMHmj|!;::,`' !H@%k|;;:</tspan>
+<tspan x="15" y="510">kHM@@@@@@@@@@@@@@@@@%%%i``;ki!mM@@@H</tspan>
+</text>
+<g fill="#c9d1d9">
+<text x="390" y="30" class="ln" style="animation-delay:0.00s">naoto@ushizaki <tspan class="cc">-——————————————————————————————————————————-</tspan></text>
+<text x="390" y="50" class="ln" style="animation-delay:0.06s"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">Windows, Linux</tspan></text>
+<text x="390" y="70" class="ln" style="animation-delay:0.12s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">2 years, 6 months, 10 days (on GitHub)</tspan></text>
+<text x="390" y="90" class="ln" style="animation-delay:0.18s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Universidade Presbiteriana Mackenzie</tspan></text>
+<text x="390" y="110" class="ln" style="animation-delay:0.24s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Computer Science Undergrad</tspan></text>
+<text x="390" y="130" class="ln" style="animation-delay:0.30s"><tspan class="cc">. </tspan><tspan class="key">Job</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Pre-sales Trainee @ NetBr</tspan></text>
+<text x="390" y="150" class="ln" style="animation-delay:0.36s"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="value">VSCode</tspan></text>
+<text x="390" y="170" class="ln" style="animation-delay:0.42s"><tspan class="cc">. </tspan></text>
+<text x="390" y="190" class="ln" style="animation-delay:0.48s"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan><tspan class="cc">.</tspan><tspan class="key">Programming</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Python, Java, C, C++, Go, Dart</tspan></text>
+<text x="390" y="210" class="ln" style="animation-delay:0.54s"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan><tspan class="cc">.</tspan><tspan class="key">Computer</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">SQL, Rego, YAML, JSON</tspan></text>
+<text x="390" y="230" class="ln" style="animation-delay:0.60s"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan><tspan class="cc">.</tspan><tspan class="key">Real</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Portuguese, English</tspan></text>
+<text x="390" y="250" class="ln" style="animation-delay:0.66s"><tspan class="cc">. </tspan></text>
+<text x="390" y="270" class="ln" style="animation-delay:0.72s"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan><tspan class="cc">.</tspan><tspan class="key">Security</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Cybersecurity, Identity (DID, IAM)</tspan></text>
+<text x="390" y="290" class="ln" style="animation-delay:0.78s"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan><tspan class="cc">.</tspan><tspan class="key">AI</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Machine Learning, Deep Learning</tspan></text>
+<text x="390" y="330" class="ln" style="animation-delay:0.90s">- Contact <tspan class="cc">-———————————————————————————————————————————————-</tspan></text>
+<text x="390" y="350" class="ln" style="animation-delay:0.96s"><tspan class="cc">. </tspan><tspan class="key">Email</tspan><tspan class="cc">.</tspan><tspan class="key">Uni</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">10437445@mackenzista.com.br</tspan></text>
+<text x="390" y="370" class="ln" style="animation-delay:1.02s"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">naoto-ushizaki</tspan></text>
+<text x="390" y="390" class="ln" style="animation-delay:1.08s"><tspan class="cc">. </tspan><tspan class="key">Discord</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">170891125</tspan></text>
+<text x="390" y="430" class="ln" style="animation-delay:1.20s">- GitHub Stats <tspan class="cc">-——————————————————————————————————————————-</tspan></text>
+<text x="390" y="450" class="ln" style="animation-delay:1.26s"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">15</tspan></text>
+<text x="390" y="470" class="ln" style="animation-delay:1.32s"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">9</tspan></text>
+<text x="390" y="490" class="ln" style="animation-delay:1.38s"><tspan class="cc">. </tspan><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">235</tspan></text>
+<text x="390" y="510" class="ln" style="animation-delay:1.44s"><tspan class="cc">. </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ............................................ </tspan><tspan class="value">4</tspan></text>
+</g>
+</svg>
