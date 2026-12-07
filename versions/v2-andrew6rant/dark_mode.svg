@@ -41,7 +41,7 @@ text, tspan {white-space: pre;}
 <g fill="#c9d1d9">
 <text x="390" y="30" class="ln" style="animation-delay:0.00s">naoto@ushizaki <tspan class="cc">-——————————————————————————————————————————-</tspan></text>
 <text x="390" y="50" class="ln" style="animation-delay:0.06s"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">Windows, Linux</tspan></text>
-<text x="390" y="70" class="ln" style="animation-delay:0.12s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">2 years, 6 months, 10 days (on GitHub)</tspan></text>
+<text x="390" y="70" class="ln" style="animation-delay:0.12s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">2 years, 6 months, 11 days (on GitHub)</tspan></text>
 <text x="390" y="90" class="ln" style="animation-delay:0.18s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Universidade Presbiteriana Mackenzie</tspan></text>
 <text x="390" y="110" class="ln" style="animation-delay:0.24s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Computer Science Undergrad</tspan></text>
 <text x="390" y="130" class="ln" style="animation-delay:0.30s"><tspan class="cc">. </tspan><tspan class="key">Job</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Pre-sales Trainee @ NetBr</tspan></text>
@@ -60,7 +60,7 @@ text, tspan {white-space: pre;}
 <text x="390" y="430" class="ln" style="animation-delay:1.20s">- GitHub Stats <tspan class="cc">-——————————————————————————————————————————-</tspan></text>
 <text x="390" y="450" class="ln" style="animation-delay:1.26s"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ............................................... </tspan><tspan class="value">15</tspan></text>
 <text x="390" y="470" class="ln" style="animation-delay:1.32s"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">9</tspan></text>
-<text x="390" y="490" class="ln" style="animation-delay:1.38s"><tspan class="cc">. </tspan><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">235</tspan></text>
+<text x="390" y="490" class="ln" style="animation-delay:1.38s"><tspan class="cc">. </tspan><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">231</tspan></text>
 <text x="390" y="510" class="ln" style="animation-delay:1.44s"><tspan class="cc">. </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ............................................ </tspan><tspan class="value">4</tspan></text>
 </g>
 </svg>
