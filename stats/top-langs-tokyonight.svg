@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165">
+<style>
+.t{font:600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#70a5fd} .l{font:600 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#38bdae}
+.r{opacity:0;animation:in .4s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.bar{transform-box:fill-box;transform:scaleX(0);animation:grow .9s ease-out forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+</style>
+<rect x=".5" y=".5" rx="6" width="299" height="164" fill="#1a1b27" stroke="#2a2e42"/>
+<text x="25" y="35" class="t">Most Used Languages</text>
+<g class="bar"><clipPath id="c"><rect x="25" y="52" width="250" height="8" rx="4"/></clipPath><g clip-path="url(#c)"><rect x="25.0" y="52" width="112.0" height="8" fill="#b07219"/><rect x="137.0" y="52" width="60.1" height="8" fill="#3178c6"/><rect x="197.1" y="52" width="29.1" height="8" fill="#f34b7d"/><rect x="226.2" y="52" width="25.1" height="8" fill="#3572A5"/><rect x="251.4" y="52" width="12.7" height="8" fill="#663399"/><rect x="264.1" y="52" width="10.9" height="8" fill="#555555"/></g></g>
+<g class="r" style="animation-delay:0.30s"><circle cx="30" cy="83" r="5" fill="#b07219"/><text x="41" y="88" class="l" style="font-weight:400;font-size:12px">Java 44.8%</text></g>
+<g class="r" style="animation-delay:0.40s"><circle cx="170" cy="83" r="5" fill="#3178c6"/><text x="181" y="88" class="l" style="font-weight:400;font-size:12px">TypeScript 24.0%</text></g>
+<g class="r" style="animation-delay:0.50s"><circle cx="30" cy="108" r="5" fill="#f34b7d"/><text x="41" y="113" class="l" style="font-weight:400;font-size:12px">C++ 11.7%</text></g>
+<g class="r" style="animation-delay:0.60s"><circle cx="170" cy="108" r="5" fill="#3572A5"/><text x="181" y="113" class="l" style="font-weight:400;font-size:12px">Python 10.1%</text></g>
+<g class="r" style="animation-delay:0.70s"><circle cx="30" cy="133" r="5" fill="#663399"/><text x="41" y="138" class="l" style="font-weight:400;font-size:12px">CSS 5.1%</text></g>
+<g class="r" style="animation-delay:0.80s"><circle cx="170" cy="133" r="5" fill="#555555"/><text x="181" y="138" class="l" style="font-weight:400;font-size:12px">C 4.4%</text></g>
+</svg>

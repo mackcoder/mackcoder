@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="195" viewBox="0 0 340 195">
+<style>
+.t{font:600 18px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#79c0ff} .l{font:600 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#c9d1d9}
+.r{opacity:0;animation:in .4s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.bar{transform-box:fill-box;transform:scaleX(0);animation:grow .9s ease-out forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+</style>
+<rect x=".5" y=".5" rx="6" width="339" height="194" fill="#0d0e12" stroke="#30363d"/>
+<text x="25" y="35" class="t">Naoto Ushizaki's GitHub Stats</text>
+<g transform="translate(25,65)"><g class="r" style="animation-delay:0.00s"><circle cx="5" cy="-5" r="4" fill="#f0b46e"/><text x="18" y="0" class="l">Total Stars:</text><text x="230" y="0" class="l" style="font-weight:700">9</text></g></g>
+<g transform="translate(25,90)"><g class="r" style="animation-delay:0.15s"><circle cx="5" cy="-5" r="4" fill="#f0b46e"/><text x="18" y="0" class="l">Commits (last year):</text><text x="230" y="0" class="l" style="font-weight:700">232</text></g></g>
+<g transform="translate(25,115)"><g class="r" style="animation-delay:0.30s"><circle cx="5" cy="-5" r="4" fill="#f0b46e"/><text x="18" y="0" class="l">Total PRs:</text><text x="230" y="0" class="l" style="font-weight:700">8</text></g></g>
+<g transform="translate(25,140)"><g class="r" style="animation-delay:0.45s"><circle cx="5" cy="-5" r="4" fill="#f0b46e"/><text x="18" y="0" class="l">Total Issues:</text><text x="230" y="0" class="l" style="font-weight:700">21</text></g></g>
+<g transform="translate(25,165)"><g class="r" style="animation-delay:0.60s"><circle cx="5" cy="-5" r="4" fill="#f0b46e"/><text x="18" y="0" class="l">Contributed to:</text><text x="230" y="0" class="l" style="font-weight:700">4</text></g></g>
+</svg>
