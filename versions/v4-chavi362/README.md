@@ -89,8 +89,8 @@
 
 <h1 align="center">GitHub Stats</h1>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=mackcoder&layout=compact&theme=tokyonight&cache_seconds=86400" alt="top languages">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mackcoder&show_icons=true&count_private=true&theme=tokyonight&cache_seconds=86400" alt="github stats">
+  <img height="165" src="../../stats/top-langs-tokyonight.svg" alt="top languages">
+  <img height="165" src="../../stats/stats-tokyonight.svg" alt="github stats">
 </p>
 <p align="center">
   <img width="88%" src="https://streak-stats.demolab.com?user=mackcoder&theme=tokyonight" alt="streak">

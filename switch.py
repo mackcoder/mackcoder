@@ -9,6 +9,7 @@ This script copies that README to the repo root and rewrites its relative
 paths (assets/..., dark_mode.svg, ...) so they point inside versions/<name>/.
 Never edit the root README.md by hand: edit versions/<name>/README.md and switch again.
 """
+import os
 import re
 import sys
 from pathlib import Path
@@ -27,10 +28,11 @@ def versions():
 def rewrite(text, name):
     def fix(m):
         path = m.group(2)
-        # only touch relative file paths (assets/x.svg, dark_mode.svg...), not links or "..."
-        if re.match(r"^([a-z]+:|#|/|\.)", path) or not re.search(r"\.\w+$", path.split("#")[0]):
+        # only touch relative file paths (assets/x.svg, ../../stats/x.svg...), not links or "..."
+        if path == "..." or re.match(r"^([a-z]+:|#|/)", path) or not re.search(r"\.\w+$", path.split("#")[0]):
             return m.group(0)
-        return f"{m.group(1)}versions/{name}/{path}{m.group(3)}"
+        target = os.path.normpath(os.path.join("versions", name, path)).replace(os.sep, "/")
+        return f"{m.group(1)}{target}{m.group(3)}"
 
     return MD_LINK.sub(fix, ATTR.sub(fix, text))
 

@@ -46,8 +46,8 @@
 <br>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mackcoder&show_icons=true&count_private=true&theme=dracula&hide_border=false&cache_seconds=86400" height="165" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mackcoder&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&cache_seconds=86400" height="165" alt="languages graph" />
+  <img src="../../stats/stats-dracula.svg" height="165" alt="stats graph" />
+  <img src="../../stats/top-langs-dracula.svg" height="165" alt="languages graph" />
 </p>
 
 <p align="center">
