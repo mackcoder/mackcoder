@@ -13,6 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mackcoder&show_icons=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d0e12&cache_seconds=86400" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mackcoder&layout=compact&theme=github_dark&hide_border=true&bg_color=0d0e12&cache_seconds=86400" height="150" alt="top languages" />
+  <img src="stats/stats-dark.svg" height="150" alt="stats" />
+  <img src="stats/top-langs-dark.svg" height="150" alt="top languages" />
 </p>
